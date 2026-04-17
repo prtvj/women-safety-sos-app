@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pymysql
+pyjwt
+passlib[bcrypt]
+pydantic
+pydantic-settings
+python-multipart
+twilio
+python-dotenv
